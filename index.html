@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera | Web Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Alex Rivera — Frontend & Full-Stack Web Developer." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#top" class="brand">Alex<span>.dev</span></a>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Alex Rivera</h1>
+          <p class="subtitle">
+            Frontend Developer crafting clean, accessible, and responsive web experiences with HTML, CSS, and JavaScript.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="avatar-card">
+            <svg viewBox="0 0 220 220" class="avatar-svg" role="img" aria-label="Developer illustration">
+              <defs>
+                <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2563eb" stop-opacity="0.18" />
+                  <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.24" />
+                </linearGradient>
+              </defs>
+              <circle cx="110" cy="110" r="98" fill="url(#bgGrad)" />
+              <rect x="44" y="62" width="132" height="92" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="2" />
+              <circle cx="58" cy="75" r="4" fill="#ef4444" />
+              <circle cx="71" cy="75" r="4" fill="#f59e0b" />
+              <circle cx="84" cy="75" r="4" fill="#10b981" />
+              <rect x="58" y="92" width="58" height="8" rx="4" fill="var(--accent)" opacity="0.85" />
+              <rect x="58" y="108" width="96" height="8" rx="4" fill="var(--text-muted)" opacity="0.4" />
+              <rect x="58" y="124" width="76" height="8" rx="4" fill="var(--text-muted)" opacity="0.3" />
+              <rect x="122" y="92" width="38" height="8" rx="4" fill="#06b6d4" opacity="0.8" />
+            </svg>
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              Open to opportunities
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Background</p>
+          <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a passionate web developer focused on building fast, intuitive user interfaces and maintainable frontend code. I enjoy turning complex problems into simple, thoughtful digital products.
+            </p>
+            <p>
+              Whether it's designing responsive layouts, writing semantic HTML, or adding smooth interactions with vanilla JavaScript, I care deeply about performance, accessibility, and clean design.
+            </p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Years Coding</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">12+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Responsive Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Toolkit</p>
+          <h2>Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Frontend Core</h3>
+            <p>Building structured markup, modern layouts, and interactive client-side logic.</p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3 / Flexbox / Grid</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Responsive Design</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>UI &amp; Accessibility</h3>
+            <p>Creating inclusive interfaces with clear visual hierarchy and keyboard support.</p>
+            <ul class="tag-list">
+              <li>Semantic HTML</li>
+              <li>ARIA Best Practices</li>
+              <li>CSS Variables</li>
+              <li>UI Prototyping</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Workflow &amp; Tools</h3>
+            <p>Collaborating cleanly with version control, browser dev tools, and REST APIs.</p>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li>
+              <li>VS Code</li>
+              <li>Fetch / REST APIs</li>
+              <li>Chrome DevTools</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="web">Web App</button>
+            <button type="button" class="filter-btn" data-filter="ui">UI Design</button>
+            <button type="button" class="filter-btn" data-filter="tool">Utility</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="web">
+            <div class="project-thumb thumb-1">
+              <span>TaskFlow</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Web App</div>
+              <h3>TaskFlow Planner</h3>
+              <p>A lightweight Kanban-style task manager with drag-and-drop columns and localStorage persistence.</p>
+              <ul class="tag-list">
+                <li>HTML</li>
+                <li>CSS Grid</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="#projects" class="text-link js-demo-link" data-project="TaskFlow Planner">Live Preview &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ui">
+            <div class="project-thumb thumb-2">
+              <span>Lumina</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">UI Design</div>
+              <h3>Lumina Landing Page</h3>
+              <p>A responsive SaaS product showcase with smooth scroll animations, pricing toggle, and accessible modals.</p>
+              <ul class="tag-list">
+                <li>HTML5</li>
+                <li>CSS Variables</li>
+                <li>Vanilla JS</li>
+              </ul>
+              <div class="project-links">
+                <a href="#projects" class="text-link js-demo-link" data-project="Lumina Landing Page">Live Preview &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="tool">
+            <div class="project-thumb thumb-3">
+              <span>WeatherNow</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Utility</div>
+              <h3>WeatherNow Dashboard</h3>
+              <p>Real-time weather forecast interface featuring city search, unit conversion, and 5-day cards.</p>
+              <ul class="tag-list">
+                <li>Fetch API</li>
+                <li>Async JS</li>
+                <li>Flexbox</li>
+              </ul>
+              <div class="project-links">
+                <a href="#projects" class="text-link js-demo-link" data-project="WeatherNow Dashboard">Live Preview &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-thumb thumb-4">
+              <span>DevNotes</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Web App</div>
+              <h3>DevNotes Markdown Editor</h3>
+              <p>Split-pane note-taking app with instant search, tag filtering, and offline browser storage.</p>
+              <ul class="tag-list">
+                <li>JavaScript</li>
+                <li>LocalStorage</li>
+                <li>CSS3</li>
+              </ul>
+              <div class="project-links">
+                <a href="#projects" class="text-link js-demo-link" data-project="DevNotes Markdown Editor">Live Preview &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's Work Together</h2>
+          <p>
+            Have a project in mind or just want to say hello? Send me a message using the form and I'll get back to you soon.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Email:</strong> alex.rivera@example.com</li>
+            <li><strong>Location:</strong> Bengaluru, India</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <small class="error-msg" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Alex Rivera. Built with HTML, CSS &amp; JS.</p>
+      <a href="#top" class="text-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Preview Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Project Preview</h3>
+        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <p id="modalDescription" class="modal-body"></p>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modalOkBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
